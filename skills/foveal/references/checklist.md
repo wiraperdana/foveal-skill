@@ -30,7 +30,7 @@ For multiple-choice or multi-select questions:
 
 | Output Medium | Required Format | Quality Rules |
 |---|---|---|
-| **Markdown or terminal** | `mermaid` (`flowchart TD/LR`, `sequenceDiagram`, `stateDiagram-v2`) or clean aligned ASCII schematic | Quote node labels that contain parentheses or special punctuation; avoid HTML tags inside Mermaid labels. |
+| **Markdown or terminal/CLI** | Vertical `mermaid` (`flowchart TD`, `stateDiagram-v2`, or compact `sequenceDiagram` with at most 3 participants) or aligned ASCII schematic | Default to top-down (`flowchart TD`), keep node labels short (max 25 to 30 chars, put details in prose below), limit parallel branches to 2, avoid `flowchart LR` and side-by-side `subgraph` blocks so inline terminal renderers stay under 80 columns and never fall back to raw code. Keep ASCII schematics under 72 chars per line. Quote node labels containing parentheses or punctuation, and avoid HTML tags in Mermaid labels. |
 | **Interactive HTML** | Inline `<svg viewBox="...">` inside a styled `.concept-viz` block | Include `role="img"` and `aria-label`, a short title above the SVG, and a 1 to 2 sentence caption below. Exclude `svg` in KaTeX `ignoredTags`. |
 
 ## 4. Audit rubric (Audit mode)
@@ -40,6 +40,6 @@ When auditing an existing draft, lecture note, or HTML guide, report findings in
 1. **Foundation completeness:** Are any technical terms, acronyms, or symbols introduced without prior definitions?
 2. **Mathematical grounding:** For every formula, are symbol meanings, formula origin or intuition, and a numerical example included?
 3. **Analogy fidelity:** Is every everyday analogy mapped explicitly back to technical concepts without distorting accuracy?
-4. **Visual presence:** Do abstract mechanisms, flows, or geometries have clean SVG or Mermaid diagrams?
+4. **Visual presence and terminal fit:** Do abstract mechanisms, flows, or geometries have clean SVG or Mermaid diagrams, and do terminal/CLI Mermaid diagrams use vertical `flowchart TD` with short labels so they render inline under 80 columns?
 5. **Comparative clarity:** Are contrasts between two or more methods or metrics summarized in a table?
 6. **Honesty and consistency:** Are all numbers grounded in source documents, canonical labels preserved, and limitations stated candidly?

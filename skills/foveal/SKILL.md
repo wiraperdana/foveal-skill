@@ -24,7 +24,7 @@ Read [references/checklist.md](references/checklist.md) for the three-step analo
 
 1. **Build the foundation from scratch (Foundation).** Make every explanation self-contained. Define all technical terms, component names, and mathematical symbols before introducing formulas, metrics, or procedural steps. For mathematical concepts, include the mathematical intuition, symbol meanings, step-by-step derivation or origin of the formula, and one concrete numerical example.
 2. **Bridge with staged analogies (Analogical Learning).** Anchor abstract mechanisms in familiar everyday situations. For multi-part concepts, build the analogy in three ordered steps: state the everyday situation, trace its cause-and-effect sequence, and map each element of the analogy explicitly back to its technical counterpart so readers see both the insight and the boundary of the analogy.
-3. **Visualize the structure (Visual Explanation).** Add a concise concept visualization for any abstract mechanism, pipeline, architecture, or geometry. Produce clean inline `<svg>` diagrams for HTML outputs, and Mermaid diagrams (`flowchart`, `sequenceDiagram`, `stateDiagram-v2`) or structured text schematics for Markdown and terminal replies.
+3. **Visualize the structure (Visual Explanation).** Add a concise concept visualization for any abstract mechanism, pipeline, architecture, or geometry. Produce clean inline `<svg>` diagrams for HTML outputs. For Markdown and terminal/CLI outputs, default to vertical Mermaid (`flowchart TD`) with compact node labels (at most 25 to 30 characters per node, at most 2 parallel branches, avoiding wide `flowchart LR` and side-by-side `subgraph` blocks) so CLI renderers display the diagram inline without overflowing terminal width (target under 80 columns; keep plain ASCII schematics under 72 columns).
 4. **Frame alternatives side by side (Comparative Framing).** Whenever two or more methods, metrics, models, or concepts are contrasted, include a compact comparison table showing core definitions, direction of improvement (for metrics), trade-offs, and when to use each option.
 5. **Verify options, clauses, or evidence (Active Verification).**
    - For multiple-choice, checkbox, or True/False items: explain why the correct option holds and why each distractor fails, separating factual claims from causal claims explicitly.
@@ -33,7 +33,7 @@ Read [references/checklist.md](references/checklist.md) for the three-step analo
 
 ## Adapt cleanly to the target medium
 
-- **Chat explanations, lecture notes, and presenter guides:** Apply all six stages in full. Use Mermaid or crisp schematics in Markdown and inline SVG in HTML.
+- **Chat explanations, lecture notes, and presenter guides:** Apply all six stages in full. Use vertical `flowchart TD` Mermaid with short labels (under 30 chars/node, total width under 80 cols) or narrow ASCII schematics in Markdown/CLI, and inline SVG in HTML.
 - **Interactive HTML study portals and exam simulations:** Include a standalone foundational block before formulas, inline SVG visuals per abstract concept, comparison tables for contrasting methods, full distractor dissection, and tool guidance (such as spreadsheet formulas) when relevant.
 - **Academic manuscripts (journals and conferences):** Keep rigorous definitions, symbol clarity, scientific diagrams, comparative tables, and verified citations mandatory. Include everyday analogies only when the target venue's conventions permit them.
 

@@ -6,11 +6,11 @@ Like the human retina's **fovea** (the central point of sharpest visual focus), 
 
 ```mermaid
 flowchart TD
-    S1["1. Foundation from Scratch (Definitions, Symbols, Formula Origin)"] --> S2["2. Staged Analogy (Everyday Situation -> Cause-Effect -> Technical Mapping)"]
-    S2 --> S3["3. Visual Explanation (Inline SVG for HTML / Mermaid for Markdown)"]
-    S3 --> S4["4. Comparative Framing (Compact Table for 2+ Methods or Metrics)"]
-    S4 --> S5["5. Active Verification (Dissect Options, Clauses, or Empirical Evidence)"]
-    S5 --> S6["6. Why It Matters (Practical Stakes and Honest Boundaries)"]
+    S1["1. Foundation from Scratch"] --> S2["2. Staged Analogy"]
+    S2 --> S3["3. Visual Explanation"]
+    S3 --> S4["4. Comparative Framing"]
+    S4 --> S5["5. Active Verification"]
+    S5 --> S6["6. Why It Matters"]
 ```
 
 ## Install

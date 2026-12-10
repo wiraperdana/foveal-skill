@@ -39,7 +39,7 @@ For harnesses without native skills discovery, tell the agent: *"Read `skills/fo
 Invoke **`/foveal`** (or ask *"explain this with FOVEAL"*) in four modes:
 
 1. **Explain:** Break down a concept, theorem, metric, architecture, or paper result from first principles with visuals and analogies.
-2. **Dissect questions:** Build self-contained exam solutions that define prerequisites first, evaluate every distractor, and split fact clauses from causal clauses.
+2. **Dissect questions & worked tutorials:** Build self-contained exam solutions opening with **Full Problem -> Known -> Goal/Asked**, followed by step-by-step explanations that pair visual diagrams (inline SVG in HTML, aligned `<= 72`-char ASCII diagrams in terminal/CLI) side-by-side with symbolic-then-numerical math, distractor analysis, and fact-vs-cause splits.
 3. **Rewrite:** Transform dense technical notes or slide scripts into clear FOVEAL explanations while preserving all original numbers, canonical labels, and caveats.
 4. **Audit:** Check an existing draft, lecture note, or HTML study guide against the five FOVEAL quality checks and report exact gaps and fixes.
 
